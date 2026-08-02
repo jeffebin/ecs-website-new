@@ -268,3 +268,5 @@ header if you chose to keep it reachable.
 - [ ] Resize 320px–1920px — no horizontal scroll
 - [ ] `prefers-reduced-motion` respected
 - [ ] No console errors on any of the 14 pages
+
+- [ ] Deployment source: Cloudflare Workers.
