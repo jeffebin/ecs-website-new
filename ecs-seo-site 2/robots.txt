@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+Disallow: /medical-disclaimer.html
+
+# privacy.html, terms.html, and medical-disclaimer.html are explicitly
+# disallowed here as a second layer on top of their own <meta name="robots"
+# content="noindex"> tags. They remain reachable via footer links (not
+# hidden from users), but are excluded from crawling/indexing because their
+# content is still marked as a placeholder pending counsel review — see
+# LEGAL-REVIEW-REQUIRED.md. Remove these Disallow lines once the pages have
+# been reviewed and the noindex tag is removed from each.
+
+Sitemap: https://ecsemergency.com/sitemap.xml
